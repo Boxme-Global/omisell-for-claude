@@ -32,6 +32,7 @@ Goal: one correct answer on real data, through the skill that already knows the 
 | Confirm / cancel / ship many orders | `bulk-order-actions` | `confirm_orders`, `cancel_orders`, `create_shipments_from_orders`, `change_order_pickup` |
 | Returns to process, return age | `returns-desk` | `return_pipeline_state`, `return_aging_summary`, `list_order_returns` |
 | Dispute a return with the marketplace | `return-dispute` | `order_return_detail`, `order_return_dispute_reasons`, `dispute_returns` |
+| Money lost on returns, failed delivery, extra shipping fees | `loss-report` | `return_loss_report` |
 | Product reviews, bad ratings, replies | `customer-reviews` | `list_reviews`, `reply_review` |
 | Stuck parcels, not picked up | `stuck-shipments` | `find_stuck_shipments_summary`, `aggregate_shipments` |
 | One parcel / tracking code | `track-shipment` | `get_shipment_journey_timeline`, `check_shipment_status_source`, `diagnose_shipment_issue` |
