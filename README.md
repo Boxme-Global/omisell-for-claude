@@ -41,7 +41,7 @@ Claude Code connects once when the plugin and the connector point at the same ad
 | Role | Skills |
 |---|---|
 | Everyone | `start`, `ask` |
-| Shop owner / manager | `morning-brief`, `weekly-business-review`, `anomaly-check`, `channel-comparison`, `dead-stock-decision` |
+| Shop owner / manager | `morning-brief`, `weekly-business-review`, `anomaly-check`, `channel-comparison`, `dead-stock-decision`, `loss-report` |
 | Order operations & customer service | `shift-start-orders`, `explain-order`, `bulk-order-actions`, `returns-desk`, `return-dispute`, `customer-reviews` |
 | Warehouse & shipping | `stuck-shipments`, `track-shipment`, `courier-scorecard`, `pack-and-handover`, `warehouse-load` |
 | E-commerce | `listing-health`, `sync-stock-price`, `price-check`, `shop-health`, `sku-lookup` |

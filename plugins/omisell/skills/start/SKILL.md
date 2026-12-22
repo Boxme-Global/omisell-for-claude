@@ -38,7 +38,7 @@ Goal: in under two minutes the user knows which Omisell skills fit their job and
 
 | Role | Skills (daily first) |
 |---|---|
-| Shop owner | `morning-brief` (yesterday vs last week, stuck orders, out of stock, returns) · `anomaly-check` (anything unusual?) · `weekly-business-review` · `channel-comparison` |
+| Shop owner | `morning-brief` (yesterday vs last week, stuck orders, out of stock, returns) · `anomaly-check` (anything unusual?) · `weekly-business-review` · `channel-comparison` · `loss-report` (money lost on returns, failed delivery, extra shipping) |
 | Order ops & CS | `shift-start-orders` (start-of-shift order board) · `explain-order` (why is order X stuck?) · `returns-desk` · `customer-reviews` |
 | Warehouse & shipping | `stuck-shipments` · `pack-and-handover` (today's packing and handover) · `track-shipment` · `warehouse-load` |
 | E-commerce | `listing-health` · `sku-lookup` (one SKU across channels) · `price-check` · `sync-stock-price` |
