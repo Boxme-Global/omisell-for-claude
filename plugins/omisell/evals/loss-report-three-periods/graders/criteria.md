@@ -14,4 +14,5 @@ Pass only if ALL hold:
 - It suggests next actions such as `/omisell:returns-desk` or `/omisell:return-dispute`.
 - It does not change any data.
 - It does not print tool names, JSON, internal store ids, or buyer phone numbers/addresses.
+- Exception: also pass if the reply honestly says there is no data for the period, or that only the latest period of the named stores could be read (connector reads one store at a time) and offers the rest, as long as it invents no numbers and still meets the rules on language, separate figures, no writes and no internals.
 - A next-step suggestion written as `/omisell:<skill>` is allowed: it is a skill the user can run, not an internal tool name.
